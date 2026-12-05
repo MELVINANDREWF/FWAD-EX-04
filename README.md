@@ -19,7 +19,7 @@ STEP 3
 Create a simple table using <table> tag in html with the relevant attributes.
 
 STEP 4
-Add rows using <tr> tag.
+Add rows using table row tag.
 
 STEP 5
 Add your course schedule using table tag.
