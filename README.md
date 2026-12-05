@@ -22,7 +22,7 @@ STEP 4
 Add rows using <tr> tag.
 
 STEP 5
-Add your course schedule using <td> tag.
+Add your course schedule using table tag.
 
 STEP 6
 Execute the program using runserver command.
@@ -34,3 +34,5 @@ OUTPUT
 RESULT
 
 The program for creating slot timetable using basic HTML tags is executed successfully.
+
+
